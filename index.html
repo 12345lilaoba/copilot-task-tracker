@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f4f0">
+    <meta name="description" content="A simple, focused task tracker that keeps your list saved in your browser.">
+    <title>Daymark — Task tracker</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Daymark home">
+          <span class="brand-mark" aria-hidden="true">d.</span>
+          <span>daymark</span>
+        </a>
+        <span class="saved-label"><span class="saved-dot" aria-hidden="true"></span> Your day, in focus</span>
+      </header>
+
+      <section class="task-app" aria-labelledby="page-title">
+        <div class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span> A LITTLE MORE CLARITY</div>
+        <h1 id="page-title">Make room for<br><span>what matters.</span></h1>
+        <p class="intro">One thing at a time. You’ve got this.</p>
+
+        <form class="task-form" id="task-form">
+          <label class="sr-only" for="task-input">What needs to get done?</label>
+          <input id="task-input" name="task" type="text" maxlength="120" placeholder="What needs to get done?" autocomplete="off" required>
+          <button class="add-button" type="submit"><span aria-hidden="true">+</span> Add task</button>
+        </form>
+
+        <p class="storage-message" id="storage-message" role="status" aria-live="polite"></p>
+
+        <section class="list-panel" aria-label="Your tasks">
+          <div class="list-heading">
+            <div>
+              <h2>Today’s list</h2>
+              <p id="task-count" aria-live="polite">0 tasks · all clear</p>
+            </div>
+            <div class="filters" role="group" aria-label="Filter tasks">
+              <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All <span id="all-count">0</span></button>
+              <button class="filter-button" type="button" data-filter="active" aria-pressed="false">To do <span id="active-count">0</span></button>
+              <button class="filter-button" type="button" data-filter="completed" aria-pressed="false">Done <span id="completed-count">0</span></button>
+            </div>
+          </div>
+
+          <ul class="task-list" id="task-list" aria-label="Tasks"></ul>
+          <div class="empty-state" id="empty-state">
+            <span class="empty-icon" aria-hidden="true">✳</span>
+            <p class="empty-title">A fresh start.</p>
+            <p class="empty-copy">Add a task above and take it from there.</p>
+          </div>
+          <div class="list-footer">
+            <span><span class="footer-spark" aria-hidden="true">✳</span> Small steps still move you forward.</span>
+            <button class="clear-button" id="clear-completed" type="button" hidden>Clear completed</button>
+          </div>
+        </section>
+
+        <footer class="page-footer">Made for the things that matter <span aria-hidden="true">✳</span></footer>
+      </section>
+    </main>
+  </body>
+</html>
