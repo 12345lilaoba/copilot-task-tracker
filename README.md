@@ -35,3 +35,8 @@ Open this folder in VS Code and use GitHub Copilot Chat to ask questions about t
 - “Help me write a test plan for task persistence and filtering.”
 
 Copilot can help explain and modify the code; review suggestions and test changes in your browser.
+
+
+## Built with GitHub Copilot
+
+GitHub Copilot in a GitHub Codespace helped generate this application from a prompt asking for a simple task tracker with add, complete, delete, filter, remaining-count, and localStorage features. Copilot created `index.html`, `styles.css`, and `app.js`, updated this README, and verified the JavaScript syntax and task-storage behavior.
